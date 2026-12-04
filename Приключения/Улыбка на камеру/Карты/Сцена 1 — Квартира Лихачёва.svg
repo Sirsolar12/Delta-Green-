@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1288" height="838" viewBox="0 0 1288 838">
+<defs><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#d4d4d4"/><line x1="0" y1="0" x2="0" y2="10" stroke="#b5b5b5" stroke-width="4"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker></defs>
+<rect width="1288" height="838" fill="#fbfaf7"/>
+<rect x="30.0" y="100.0" width="798.0" height="708.0" fill="#ecebe7"/>
+<rect x="30.0" y="100.0" width="798.0" height="15.0" fill="#f3f6f9" opacity="1"/>
+<rect x="84.0" y="208.0" width="327.0" height="195.0" fill="#eadcc1" opacity="1"/>
+<rect x="418.2" y="208.0" width="253.8" height="195.0" fill="#eadcc1" opacity="1"/>
+<rect x="108.0" y="133.0" width="240.0" height="57.0" fill="#cfc8bb" opacity="1"/>
+<rect x="438.0" y="133.0" width="222.0" height="57.0" fill="#cfc8bb" opacity="1"/>
+<polygon points="300.0,410.2 564.0,410.2 564.0,532.0 384.0,532.0 384.0,664.0 300.0,664.0" fill="#eadcc1"/>
+<rect x="391.2" y="539.2" width="106.8" height="124.8" fill="#d6e1e6" opacity="1"/>
+<rect x="505.2" y="539.2" width="58.8" height="88.8" fill="#d6e1e6" opacity="1"/>
+<rect x="505.2" y="635.2" width="58.8" height="28.8" fill="#9c9488" opacity="1"/>
+<rect x="571.2" y="410.2" width="172.8" height="253.8" fill="#e4e0d2" opacity="1"/>
+<polygon points="744.0,466.0 789.0,493.0 789.0,577.0 744.0,604.0" fill="#e4e0d2"/>
+<rect x="30.0" y="410.2" width="258.0" height="271.8" fill="#cfcdc9" opacity="1"/>
+<rect x="690.0" y="115.0" width="138.0" height="277.2" fill="#f3f6f9" opacity="1"/>
+<rect x="180.0" y="694.0" width="456.0" height="114.0" fill="#dcd6ca" opacity="1"/>
+<rect x="30.0" y="694.0" width="141.0" height="114.0" fill="#cfcdc9" opacity="1"/>
+<rect x="645.0" y="682.0" width="183.0" height="126.0" fill="#cfcdc9" opacity="1"/>
+<path d="M693.0,535.0 Q720.0,568.0 714.0,592.0 Q708.0,616.0 718.5,638.5 L729.0,661.0" fill="none" stroke="#e07b20" stroke-width="2.2" stroke-linecap="round" opacity="1"/>
+<rect x="87.0" y="250.0" width="123.0" height="108.0" rx="2" fill="#dde3ea" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g><text x="148.5" y="307.6" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="normal" font-style="normal" text-anchor="middle" fill="#3a352f">кровать</text></g>
+<rect x="87.0" y="223.0" width="27.0" height="24.0" rx="2" fill="#c7b398" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<rect x="87.0" y="361.0" width="27.0" height="24.0" rx="2" fill="#c7b398" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<rect x="375.0" y="214.0" width="34.8" height="138.0" rx="2" fill="#c7b398" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g transform="rotate(-90 392.4 283.0)"><text x="392.4" y="286.2" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="9" font-weight="normal" font-style="normal" text-anchor="middle" fill="#3a352f">шкаф</text></g>
+<circle cx="300.0" cy="352.0" r="22.8" fill="#9fb0bd" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g><text x="300.0" y="354.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="7" font-weight="normal" font-style="normal" text-anchor="middle" fill="#3a352f">кресло</text></g>
+<rect x="420.0" y="238.0" width="54.0" height="132.0" rx="2" fill="#9fb0bd" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g transform="rotate(-90 447.0 304.0)"><text x="447.0" y="307.6" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="normal" font-style="normal" text-anchor="middle" fill="#3a352f">диван</text></g>
+<rect x="504.0" y="274.0" width="60.0" height="42.0" rx="2" fill="#c7b398" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g><text x="534.0" y="297.9" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="8" font-weight="normal" font-style="normal" text-anchor="middle" fill="#3a352f">столик</text></g>
+<rect x="642.0" y="244.0" width="28.8" height="120.0" rx="2" fill="#555" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g transform="rotate(-90 656.4 304.0)"><text x="656.4" y="307.2" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="9" font-weight="normal" font-style="normal" text-anchor="middle" fill="#fff">ТВ</text></g>
+<rect x="504.0" y="376.0" width="165.0" height="25.8" rx="2" fill="#e2d3b8" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g><text x="586.5" y="391.4" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="7" font-weight="normal" font-style="normal" text-anchor="middle" fill="#3a352f">полка: кубки, фото с команды</text></g>
+<polyline points="648.0,373.0 624.0,328.0" fill="none" stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="657.0,373.0 645.0,325.0" fill="none" stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<rect x="486.0" y="412.0" width="76.2" height="27.0" rx="2" fill="#c7b398" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g><text x="524.1" y="428.4" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="8" font-weight="normal" font-style="normal" text-anchor="middle" fill="#3a352f">шкаф</text></g>
+<rect x="301.2" y="544.0" width="19.8" height="78.0" rx="2" fill="#c7b398" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g transform="rotate(-90 311.4 583.0)"><text x="311.4" y="585.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="7" font-weight="normal" font-style="normal" text-anchor="middle" fill="#3a352f">вешалка</text></g>
+<rect x="301.2" y="628.0" width="28.8" height="33.0" rx="2" fill="#c7b398" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g><text x="315.6" y="647.0" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="6" font-weight="normal" font-style="normal" text-anchor="middle" fill="#3a352f">обув.</text></g>
+<rect x="393.0" y="619.0" width="103.2" height="43.2" rx="2" fill="#fff" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g><text x="444.6" y="643.8" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="9" font-weight="normal" font-style="normal" text-anchor="middle" fill="#3a352f">ванна</text></g>
+<circle cx="477.0" cy="565.0" r="13.2" fill="#fff" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<rect x="393.0" y="544.0" width="30.0" height="30.0" rx="2" fill="#fff" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g><text x="408.0" y="585.9" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="8" font-weight="normal" font-style="normal" text-anchor="middle" fill="#3a352f">СМ</text></g>
+<circle cx="534.0" cy="592.0" r="13.2" fill="#fff" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<rect x="618.0" y="412.0" width="124.2" height="36.0" rx="2" fill="#e8e3d8" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<circle cx="645.0" cy="430.0" r="10.8" fill="#ddd" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<circle cx="669.0" cy="430.0" r="10.8" fill="#ddd" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g><text x="657.0" y="460.1" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="7" font-weight="normal" font-style="normal" text-anchor="middle" fill="#3a352f">плита</text></g>
+<rect x="696.0" y="415.0" width="36.0" height="30.0" rx="2" fill="#cfe2ea" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g><text x="714.0" y="459.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="7" font-weight="normal" font-style="normal" text-anchor="middle" fill="#3a352f">мойка</text></g>
+<rect x="573.0" y="622.0" width="39.0" height="40.2" rx="2" fill="#fff" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g><text x="592.5" y="644.6" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="7" font-weight="normal" font-style="normal" text-anchor="middle" fill="#3a352f">холод.</text></g>
+<circle cx="711.0" cy="535.0" r="33.0" fill="#c7b398" stroke="#7d6a50" stroke-width="1.3" opacity="1"/>
+<circle cx="711.0" cy="583.0" r="12.0" fill="#fff" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<circle cx="759.0" cy="535.0" r="12.0" fill="#fff" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<circle cx="711.0" cy="487.0" r="12.0" fill="#fff" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<circle cx="705.0" cy="553.0" r="4.8" fill="#fff" stroke="#666" stroke-width="1.3" opacity="1"/>
+<rect x="204.0" y="706.0" width="72.0" height="90.0" rx="2" fill="#9a9a9a" stroke="#6b645b" stroke-width="1.3" opacity="1"/>
+<g><text x="240.0" y="754.2" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="9" font-weight="normal" font-style="normal" text-anchor="middle" fill="#fff">лифт</text></g>
+<rect x="468.0" y="703.0" width="156.0" height="96.0" rx="0" fill="#cfcac2" stroke="#8a847a" stroke-width="1.3" opacity="1"/>
+<polyline points="487.5,703.0 487.5,799.0" fill="none" stroke="#8a847a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="507.0,703.0 507.0,799.0" fill="none" stroke="#8a847a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="526.5,703.0 526.5,799.0" fill="none" stroke="#8a847a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="546.0,703.0 546.0,799.0" fill="none" stroke="#8a847a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="565.5,703.0 565.5,799.0" fill="none" stroke="#8a847a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="585.0,703.0 585.0,799.0" fill="none" stroke="#8a847a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="604.5,703.0 604.5,799.0" fill="none" stroke="#8a847a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<g stroke="#000" stroke-opacity="0.13" stroke-width="1"><line x1="84.0" y1="100.0" x2="84.0" y2="808.0"/><line x1="144.0" y1="100.0" x2="144.0" y2="808.0"/><line x1="204.0" y1="100.0" x2="204.0" y2="808.0"/><line x1="264.0" y1="100.0" x2="264.0" y2="808.0"/><line x1="324.0" y1="100.0" x2="324.0" y2="808.0"/><line x1="384.0" y1="100.0" x2="384.0" y2="808.0"/><line x1="444.0" y1="100.0" x2="444.0" y2="808.0"/><line x1="504.0" y1="100.0" x2="504.0" y2="808.0"/><line x1="564.0" y1="100.0" x2="564.0" y2="808.0"/><line x1="624.0" y1="100.0" x2="624.0" y2="808.0"/><line x1="684.0" y1="100.0" x2="684.0" y2="808.0"/><line x1="744.0" y1="100.0" x2="744.0" y2="808.0"/><line x1="804.0" y1="100.0" x2="804.0" y2="808.0"/><line x1="30.0" y1="148.0" x2="828.0" y2="148.0"/><line x1="30.0" y1="208.0" x2="828.0" y2="208.0"/><line x1="30.0" y1="268.0" x2="828.0" y2="268.0"/><line x1="30.0" y1="328.0" x2="828.0" y2="328.0"/><line x1="30.0" y1="388.0" x2="828.0" y2="388.0"/><line x1="30.0" y1="448.0" x2="828.0" y2="448.0"/><line x1="30.0" y1="508.0" x2="828.0" y2="508.0"/><line x1="30.0" y1="568.0" x2="828.0" y2="568.0"/><line x1="30.0" y1="628.0" x2="828.0" y2="628.0"/><line x1="30.0" y1="688.0" x2="828.0" y2="688.0"/><line x1="30.0" y1="748.0" x2="828.0" y2="748.0"/><line x1="30.0" y1="808.0" x2="828.0" y2="808.0"/></g>
+<rect x="66.0" y="190.0" width="624.0" height="18.0" fill="#3b3b3e"/>
+<rect x="66.0" y="190.0" width="18.0" height="220.2" fill="#3b3b3e"/>
+<rect x="672.0" y="190.0" width="18.0" height="220.2" fill="#3b3b3e"/>
+<rect x="411.0" y="208.0" width="7.2" height="195.0" fill="#3b3b3e"/>
+<rect x="66.0" y="403.0" width="606.0" height="7.2" fill="#3b3b3e"/>
+<rect x="672.0" y="392.2" width="90.0" height="18.0" fill="#3b3b3e"/>
+<rect x="288.0" y="403.0" width="12.0" height="279.0" fill="#3b3b3e"/>
+<rect x="564.0" y="403.0" width="7.2" height="279.0" fill="#3b3b3e"/>
+<rect x="384.0" y="532.0" width="180.0" height="7.2" fill="#3b3b3e"/>
+<rect x="384.0" y="532.0" width="7.2" height="132.0" fill="#3b3b3e"/>
+<rect x="498.0" y="532.0" width="7.2" height="132.0" fill="#3b3b3e"/>
+<rect x="505.2" y="628.0" width="58.8" height="7.2" fill="#3b3b3e"/>
+<rect x="288.0" y="664.0" width="474.0" height="18.0" fill="#3b3b3e"/>
+<rect x="744.0" y="392.2" width="18.0" height="73.8" fill="#3b3b3e"/>
+<rect x="744.0" y="604.0" width="18.0" height="78.0" fill="#3b3b3e"/>
+<polyline points="744.0,460.0 795.0,488.8 795.0,581.2 744.0,610.0" fill="none" stroke="#3b3b3e" stroke-width="18.0" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="744.0,460.0 795.0,488.8 795.0,581.2 744.0,610.0" fill="none" stroke="#cfe7f4" stroke-width="7.199999999999999" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<rect x="100.8" y="125.8" width="254.4" height="7.2" fill="#3b3b3e"/>
+<rect x="100.8" y="125.8" width="7.2" height="64.2" fill="#3b3b3e"/>
+<rect x="348.0" y="125.8" width="7.2" height="64.2" fill="#3b3b3e"/>
+<rect x="108.0" y="125.8" width="240.0" height="7.2" fill="#cfe7f4" stroke="#4f7488" stroke-width="1"/>
+<line x1="108.0" y1="129.4" x2="348.0" y2="129.4" stroke="#4f7488" stroke-width="1"/>
+<rect x="430.8" y="125.8" width="236.4" height="7.2" fill="#3b3b3e"/>
+<rect x="430.8" y="125.8" width="7.2" height="64.2" fill="#3b3b3e"/>
+<rect x="660.0" y="125.8" width="7.2" height="64.2" fill="#3b3b3e"/>
+<rect x="438.0" y="125.8" width="222.0" height="7.2" fill="#cfe7f4" stroke="#4f7488" stroke-width="1"/>
+<line x1="438.0" y1="129.4" x2="660.0" y2="129.4" stroke="#4f7488" stroke-width="1"/>
+<rect x="171.0" y="682.0" width="9.0" height="126.0" fill="#3b3b3e"/>
+<rect x="636.0" y="682.0" width="9.0" height="126.0" fill="#3b3b3e"/>
+<rect x="174.0" y="190.0" width="138.0" height="18.0" fill="#cfe7f4" stroke="#4f7488" stroke-width="1"/>
+<line x1="174.0" y1="199.0" x2="312.0" y2="199.0" stroke="#4f7488" stroke-width="1"/>
+<rect x="456.0" y="190.0" width="144.0" height="18.0" fill="#cfe7f4" stroke="#4f7488" stroke-width="1"/>
+<line x1="456.0" y1="199.0" x2="600.0" y2="199.0" stroke="#4f7488" stroke-width="1"/>
+<rect x="120.0" y="190.0" width="42.0" height="18.0" fill="#f2ece0"/>
+<rect x="612.0" y="190.0" width="42.0" height="18.0" fill="#f2ece0"/>
+<rect x="351.0" y="403.0" width="48.0" height="7.2" fill="#f2ece0"/>
+<rect x="430.2" y="403.0" width="48.0" height="7.2" fill="#f2ece0"/>
+<rect x="564.0" y="430.0" width="7.2" height="48.0" fill="#f2ece0"/>
+<rect x="402.0" y="532.0" width="39.0" height="7.2" fill="#f2ece0"/>
+<rect x="516.0" y="532.0" width="39.0" height="7.2" fill="#f2ece0"/>
+<rect x="312.0" y="664.0" width="57.0" height="18.0" fill="#6e5a46"/>
+<rect x="171.0" y="718.0" width="9.0" height="54.0" fill="#6e5a46"/>
+<rect x="636.0" y="712.0" width="9.0" height="54.0" fill="#6e5a46"/>
+<line x1="120.0" y1="190.0" x2="120.0" y2="148.0" stroke="#55504a" stroke-width="2.4"/>
+<path d="M120.0,148.0 A42.0,42.0 0 0 1 162.0,190.0" fill="none" stroke="#7a736a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="654.0" y1="190.0" x2="654.0" y2="148.0" stroke="#55504a" stroke-width="2.4"/>
+<path d="M654.0,148.0 A42.0,42.0 0 0 0 612.0,190.0" fill="none" stroke="#7a736a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="399.0" y1="403.0" x2="399.0" y2="355.0" stroke="#55504a" stroke-width="2.4"/>
+<path d="M399.0,355.0 A48.0,48.0 0 0 0 351.0,403.0" fill="none" stroke="#7a736a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="430.2" y1="403.0" x2="430.2" y2="355.0" stroke="#55504a" stroke-width="2.4"/>
+<path d="M430.2,355.0 A48.0,48.0 0 0 1 478.2,403.0" fill="none" stroke="#7a736a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="571.2" y1="430.0" x2="619.2" y2="430.0" stroke="#55504a" stroke-width="2.4"/>
+<path d="M619.2,430.0 A48.0,48.0 0 0 1 571.2,478.0" fill="none" stroke="#7a736a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="402.0" y1="539.2" x2="402.0" y2="578.2" stroke="#55504a" stroke-width="2.4"/>
+<path d="M402.0,578.2 A39.0,39.0 0 0 0 441.0,539.2" fill="none" stroke="#7a736a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="555.0" y1="539.2" x2="555.0" y2="578.2" stroke="#55504a" stroke-width="2.4"/>
+<path d="M555.0,578.2 A39.0,39.0 0 0 1 516.0,539.2" fill="none" stroke="#7a736a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="312.0" y1="682.0" x2="312.0" y2="739.0" stroke="#55504a" stroke-width="2.4"/>
+<path d="M312.0,739.0 A57.0,57.0 0 0 0 369.0,682.0" fill="none" stroke="#7a736a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="171.0" y1="718.0" x2="117.0" y2="718.0" stroke="#55504a" stroke-width="2.4"/>
+<path d="M117.0,718.0 A54.0,54.0 0 0 0 171.0,772.0" fill="none" stroke="#7a736a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="645.0" y1="712.0" x2="699.0" y2="712.0" stroke="#55504a" stroke-width="2.4"/>
+<path d="M699.0,712.0 A54.0,54.0 0 0 1 645.0,766.0" fill="none" stroke="#7a736a" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="379.2" y="556.0" width="4.2" height="66.0" rx="2" fill="#cfe7f4" stroke="#4f7488" stroke-width="1.3" opacity="1"/>
+<circle cx="349.2" cy="586.0" r="21.6" fill="#ffffff" stroke="#b3261e" stroke-width="2" opacity="0.85" stroke-dasharray="5 3"/>
+<circle cx="657.0" cy="535.0" r="22.8" fill="#ffffff" stroke="#b3261e" stroke-width="2" opacity="0.85" stroke-dasharray="5 3"/>
+<g transform="rotate(270.0 693.0 535.0)"><circle cx="693.0" cy="535.0" r="7" fill="none" stroke="#777" stroke-width="0.8" stroke-dasharray="2 2"/><rect x="687.0" y="532.0" width="12" height="6" rx="1.5" fill="#222" stroke="#9fd3ff" stroke-width="1.4"/></g>
+<rect x="723.0" y="653.2" width="12.0" height="9.6" rx="2" fill="#fff" stroke="#e07b20" stroke-width="1.3" opacity="1"/>
+<circle cx="576.0" cy="535.0" r="7.8" fill="#fff" stroke="#222" stroke-width="1.3" opacity="1"/>
+<g><text x="349.2" y="624.4" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="bold" font-style="normal" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">Жданова</text><text x="349.2" y="624.4" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="bold" font-style="normal" text-anchor="middle" fill="#b3261e">Жданова</text></g>
+<g><text x="657.0" y="574.6" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="bold" font-style="normal" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">Фёдор</text><text x="657.0" y="574.6" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="bold" font-style="normal" text-anchor="middle" fill="#b3261e">Фёдор</text></g>
+<g><text x="546.0" y="754.6" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="normal" font-style="normal" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">лестница</text><text x="546.0" y="754.6" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="normal" font-style="normal" text-anchor="middle" fill="#4b463f">лестница</text></g>
+<g><text x="258.0" y="283.2" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">Спальня</text><text x="258.0" y="283.2" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#5b5348">Спальня</text><text x="258.0" y="298.2" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">17,5 м²</text><text x="258.0" y="298.2" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#5b5348">17,5 м²</text></g>
+<g><text x="570.0" y="343.2" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">Гостиная</text><text x="570.0" y="343.2" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#5b5348">Гостиная</text><text x="570.0" y="358.2" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">13,6 м²</text><text x="570.0" y="358.2" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#5b5348">13,6 м²</text></g>
+<g><text x="660.0" y="619.4" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">Кухня</text><text x="660.0" y="619.4" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle" fill="#5b5348">Кухня</text><text x="660.0" y="633.2" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">12,6 м²</text><text x="660.0" y="633.2" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle" fill="#5b5348">12,6 м²</text></g>
+<g><text x="450.0" y="485.3" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">Коридор</text><text x="450.0" y="485.3" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle" fill="#5b5348">Коридор</text></g>
+<g><text x="342.0" y="517.9" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="normal" font-style="italic" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">При-</text><text x="342.0" y="517.9" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="normal" font-style="italic" text-anchor="middle" fill="#5b5348">При-</text><text x="342.0" y="529.4" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="normal" font-style="italic" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">хожая</text><text x="342.0" y="529.4" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="normal" font-style="italic" text-anchor="middle" fill="#5b5348">хожая</text></g>
+<g><text x="444.0" y="592.6" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="normal" font-style="italic" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">Ванная</text><text x="444.0" y="592.6" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="normal" font-style="italic" text-anchor="middle" fill="#5b5348">Ванная</text></g>
+<g><text x="228.0" y="163.6" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="normal" font-style="italic" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">Балкон</text><text x="228.0" y="163.6" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="normal" font-style="italic" text-anchor="middle" fill="#5b5348">Балкон</text></g>
+<g><text x="549.0" y="163.6" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="normal" font-style="italic" text-anchor="middle" fill="#fbf8f2" stroke="#fbf8f2" stroke-width="3.5" stroke-linejoin="round" opacity="0.9">Балкон</text><text x="549.0" y="163.6" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="10" font-weight="normal" font-style="italic" text-anchor="middle" fill="#5b5348">Балкон</text></g>
+<g><text x="360.0" y="761.0" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="middle" fill="#5b5348">лестничная площадка</text></g>
+<g><text x="156.0" y="548.3" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle" fill="#666">соседи</text></g>
+<circle cx="684.0" cy="499.0" r="11" fill="#b3261e" stroke="#fff" stroke-width="2"/>
+<text x="684.0" y="503.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<circle cx="597.0" cy="508.0" r="11" fill="#b3261e" stroke="#fff" stroke-width="2"/>
+<text x="597.0" y="512.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<circle cx="369.0" cy="646.0" r="11" fill="#b3261e" stroke="#fff" stroke-width="2"/>
+<text x="369.0" y="650.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<circle cx="309.0" cy="526.0" r="11" fill="#b3261e" stroke="#fff" stroke-width="2"/>
+<text x="309.0" y="530.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<circle cx="489.0" cy="355.0" r="11" fill="#b3261e" stroke="#fff" stroke-width="2"/>
+<text x="489.0" y="359.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+<circle cx="420.0" cy="604.0" r="11" fill="#b3261e" stroke="#fff" stroke-width="2"/>
+<text x="420.0" y="608.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<circle cx="624.0" cy="304.0" r="11" fill="#b3261e" stroke="#fff" stroke-width="2"/>
+<text x="624.0" y="308.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">7</text>
+<rect x="30.0" y="100.0" width="798.0" height="708.0" fill="none" stroke="#6d665c" stroke-width="1.5"/>
+<text x="30" y="56" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="24" font-weight="bold" fill="#2d2924">Сцена 1 — Квартира Лихачёва</text>
+<text x="30" y="80" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="14" fill="#6b645b">Двушка П-44Т (по плану на 65,7 м²) · вид сверху</text>
+<text x="848.0" y="104" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#2d2924">Ключ</text>
+<circle cx="859.0" cy="125" r="10" fill="#b3261e"/><text x="859.0" y="129.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="876.0" y="130" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">Фёдор за кухонным столом. Телефон на подставке</text>
+<text x="876.0" y="147" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">у сахарницы снимает его на фронтальную камеру,</text>
+<text x="876.0" y="164" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">зарядка тянется к розетке.</text>
+<circle cx="859.0" cy="184" r="10" fill="#b3261e"/><text x="859.0" y="188.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="876.0" y="189" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">Часы на стене за спиной Фёдора: в кадре стоят,</text>
+<text x="876.0" y="206" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">вживую идут.</text>
+<circle cx="859.0" cy="226" r="10" fill="#b3261e"/><text x="859.0" y="230.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="876.0" y="231" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">Жданова встречает в дверях: заплаканная,</text>
+<text x="876.0" y="248" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">говорит шёпотом.</text>
+<circle cx="859.0" cy="268" r="10" fill="#b3261e"/><text x="859.0" y="272.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="876.0" y="273" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">Вешалка: в кармане куртки бирка из морга «ГКБ</text>
+<text x="876.0" y="290" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">№1, ПАО, Лихачёв Ф.» (Поиск).</text>
+<circle cx="859.0" cy="310" r="10" fill="#b3261e"/><text x="859.0" y="314.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+<text x="876.0" y="315" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">Совместные фото на полке и стенах: Фёдора нет</text>
+<text x="876.0" y="332" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">ни на одном (Бдительность, 0/1).</text>
+<circle cx="859.0" cy="352" r="10" fill="#b3261e"/><text x="859.0" y="356.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<text x="876.0" y="357" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">Свет включён везде, даже в ванной. Холодно,</text>
+<text x="876.0" y="374" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">хотя батареи горячие.</text>
+<circle cx="859.0" cy="394" r="10" fill="#b3261e"/><text x="859.0" y="398.5" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">7</text>
+<text x="876.0" y="399" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">Клюшки и кубки — деталь для атмосферы (Лихачёв</text>
+<text x="876.0" y="416" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">играет в любительский хоккей).</text>
+<text x="848.0" y="451" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#2d2924">Обозначения</text>
+<circle cx="862.0" cy="470" r="10" fill="#fff" stroke="#b3261e" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="884.0" y="475" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">место под фишку</text>
+<rect x="856.0" y="493" width="12" height="6" rx="1.5" fill="#222" stroke="#9fd3ff" stroke-width="1.4"/>
+<text x="884.0" y="501" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">телефон на подставке</text>
+<path d="M850.0,522 q6,-8 12,0 t12,0" fill="none" stroke="#e07b20" stroke-width="2.2"/>
+<text x="884.0" y="527" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">зарядка</text>
+<line x1="852.0" y1="556" x2="852.0" y2="538" stroke="#55504a" stroke-width="2.4"/><path d="M852.0,538 A18,18 0 0 1 870.0,556" fill="none" stroke="#7a736a" stroke-dasharray="4 3"/>
+<text x="884.0" y="553" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">дверь и сторона открывания</text>
+<rect x="850.0" y="570" width="24" height="8" fill="#cfe7f4" stroke="#4f7488"/><line x1="850.0" y1="574" x2="874.0" y2="574" stroke="#4f7488"/>
+<text x="884.0" y="579" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">окно</text>
+<rect x="850.0" y="592" width="24" height="16" fill="#cfcdc9" stroke="#aaa"/>
+<text x="884.0" y="605" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="13" fill="#2d2924">соседние квартиры</text>
+<text x="848.0" y="639" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" fill="#6b645b" font-style="italic">Подробности сцены и проверки — в заметке «Сцена 1 —</text>
+<text x="848.0" y="655" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" fill="#6b645b" font-style="italic">Квартира Лихачёва».</text>
+<text x="848.0" y="677" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" fill="#6b645b" font-style="italic">Если героиня снимает Фёдора на свой телефон, в кадре</text>
+<text x="848.0" y="693" font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" fill="#6b645b" font-style="italic">потом окажется пустая кухня.</text>
+<g font-family="Arial, 'Helvetica Neue', 'DejaVu Sans', sans-serif" font-size="12" fill="#2d2924"><rect x="848.0" y="790.0" width="60" height="8" fill="#2d2924"/><rect x="908.0" y="790.0" width="60" height="8" fill="#fff" stroke="#2d2924"/><rect x="968.0" y="790.0" width="60" height="8" fill="#2d2924"/><text x="848.0" y="810.0">0</text><text x="1028.0" y="810.0" text-anchor="middle">3 м</text><text x="1048.0" y="797.0">1 клетка = 1 м</text></g>
+</svg>
